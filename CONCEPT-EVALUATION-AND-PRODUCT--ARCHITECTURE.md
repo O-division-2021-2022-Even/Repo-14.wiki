@@ -20,6 +20,25 @@
 
 
 # JUSTIFICATION FOR PUGH CHART
+|SL NO|Objective|Score Allowcated|Justification|
+|-----|---------|----------------|-------------|
+|1|Safety|-7||
+||Cost|0|
+||Defence|0|
+||Attack|5|
+|2|Safety|Datum|
+||Cost|Datum|
+||Defence|Datum|
+||Attack|Datum|
+|3|Safety|14||
+||Cost|-4|
+||Defence|5|
+||Attack|5|
+|4|Safety|0||
+||Cost|0|
+||Defence|-10|
+||Attack|5|
+
 
 # PRODUCT ARCHITECTURE
 
