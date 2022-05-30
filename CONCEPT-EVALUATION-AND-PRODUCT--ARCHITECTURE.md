@@ -54,28 +54,28 @@
 # INTERACTING BETWEEN SUBSTEMS
 |MOVEMENT|BLADE MOVEMENT|ARM MOVEMENT|RANGE FIRING|
 |-----|---------|----------------|-------------|
-|SPACIAL|Null|Null|Null|
-|DATA|Null|Null|Null|
-|MATERIAL|Null|Null|Null|
+|SPACIAL|YES|YES|YES|
+|DATA|NO|NO|YES|
+|MATERIAL||||
 
 
 |BLADE MOVEMENT|MOVEMENT|ARM MOVEMENT|RANGE FIRING|
 |-----|---------|----------------|-------------|
-|SPACIAL|Null|Null|Null|
-|DATA|Null|Null|Null|
-|MATERIAL|Null|Null|Null|
+|SPACIAL|YES|NO|NO|
+|DATA|NO|NO|NO|
+|MATERIAL||||
 
 |ARM MOVEMENT|BLADE MOVEMENT|MOVEMENT|RANGE FIRING|
 |-----|---------|----------------|-------------|
-|SPACIAL|Null|Null|Null|
-|DATA|Null|Null|Null|
-|MATERIAL|Null|Null|Null|
+|SPACIAL|NO|YES|NO|
+|DATA|NO|NO|NO|
+|MATERIAL||||
 
 |RANGE FIRING|ARM MOVEMENT|BLADE MOVEMENT|MOVEMENT|
 |-----|---------|----------------|-------------|
-|SPACIAL|Null|Null|Null|
-|DATA|Null|Null|Null|
-|MATERIAL|Null|Null|Null|
+|SPACIAL|NO|NO|YES|
+|DATA|NO|NO|YES|
+|MATERIAL||||
 
 
 
