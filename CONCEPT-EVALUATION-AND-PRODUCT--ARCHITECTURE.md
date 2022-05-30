@@ -22,18 +22,18 @@
 # JUSTIFICATION FOR PUGH CHART
 |SL NO|Objective|Score Allowcated|Justification|
 |-----|---------|----------------|-------------|
-|1|Safety|-7||
-||Cost|0|
-||Defence|0|
-||Attack|5|
+|1|Safety|-7|Not very safe due to open rotating blade|
+||Cost|0||
+||Defence|5|Defence is so good|
+||Attack|5|It can grab other bot and bring it closer to its blade|
 |2|Safety|Datum|Selected as datum|
 ||Cost|Datum|Selected as datum|
 ||Defence|Datum|Selected as datum|
 ||Attack|Datum|Selected as datum|
-|3|Safety|14||
-||Cost|-4|
-||Defence|5|
-||Attack|5|
+|3|Safety|14|Not sharp moving parts|
+||Cost|-4|Expensive as too many mechanical parts will be used in its firing system|
+||Defence|0|Defence is good as it can dodge opponents attack|
+||Attack|10|It can attack on opponent from a distance|
 |4|Safety|0||
 ||Cost|0|
 ||Defence|-10|
