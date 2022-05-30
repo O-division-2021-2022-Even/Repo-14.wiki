@@ -26,10 +26,10 @@
 ||Cost|0|
 ||Defence|0|
 ||Attack|5|
-|2|Safety|Datum|
-||Cost|Datum|
-||Defence|Datum|
-||Attack|Datum|
+|2|Safety|Datum|Selected as datum|
+||Cost|Datum|Selected as datum|
+||Defence|Datum|Selected as datum|
+||Attack|Datum|Selected as datum|
 |3|Safety|14||
 ||Cost|-4|
 ||Defence|5|
@@ -43,6 +43,13 @@
 # PRODUCT ARCHITECTURE
 
 # FUNCTION CLUSTERING 
+|SI.NO|SUB SYSTEM|
+|-----|----------|
+|1|Movement|
+|2|Blade movement|
+|3|Arm movement|
+|4|Range firing|
+
 
 # INTERACTING BETWEEN SUBSTEMS
 
